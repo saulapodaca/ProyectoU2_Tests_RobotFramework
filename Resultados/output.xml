@@ -1,0 +1,1098 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.2 (Python 3.12.0 on win32)" generated="2026-05-01T00:53:07.836892" rpa="false" schemaversion="5">
+<suite id="s1" name="Test" source="C:\Users\saula\PycharmProjects\ProyectoU2\Tests\test.robot">
+<test id="s1-t1" name="TC_001_Agregar_Quitar_Elementos" line="8">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-05-01T00:53:08.378246" level="INFO">Opening browser 'edge' to base url 'https://the-internet.herokuapp.com/add_remove_elements/'.</msg>
+<arg>${URL}add_remove_elements/</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-05-01T00:53:08.377247" elapsed="1.499903"/>
+</kw>
+<for flavor="IN RANGE">
+<iter>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-05-01T00:53:09.879160" level="INFO">Clicking button 'Add Element'.</msg>
+<arg>Add Element</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-01T00:53:09.878152" elapsed="1.191923"/>
+</kw>
+<var name="${i}">0</var>
+<status status="PASS" start="2026-05-01T00:53:09.878152" elapsed="1.193217"/>
+</iter>
+<iter>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-05-01T00:53:11.071369" level="INFO">Clicking button 'Add Element'.</msg>
+<arg>Add Element</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-01T00:53:11.071369" elapsed="0.103393"/>
+</kw>
+<var name="${i}">1</var>
+<status status="PASS" start="2026-05-01T00:53:11.071369" elapsed="0.103393"/>
+</iter>
+<iter>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-05-01T00:53:11.175762" level="INFO">Clicking button 'Add Element'.</msg>
+<arg>Add Element</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-01T00:53:11.174762" elapsed="0.069389"/>
+</kw>
+<var name="${i}">2</var>
+<status status="PASS" start="2026-05-01T00:53:11.174762" elapsed="0.069389"/>
+</iter>
+<iter>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-05-01T00:53:11.244151" level="INFO">Clicking button 'Add Element'.</msg>
+<arg>Add Element</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-01T00:53:11.244151" elapsed="0.160736"/>
+</kw>
+<var name="${i}">3</var>
+<status status="PASS" start="2026-05-01T00:53:11.244151" elapsed="0.160736"/>
+</iter>
+<iter>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-05-01T00:53:11.404887" level="INFO">Clicking button 'Add Element'.</msg>
+<arg>Add Element</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-01T00:53:11.404887" elapsed="0.136146"/>
+</kw>
+<var name="${i}">4</var>
+<status status="PASS" start="2026-05-01T00:53:11.404887" elapsed="0.136146"/>
+</iter>
+<iter>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-05-01T00:53:11.541033" level="INFO">Clicking button 'Add Element'.</msg>
+<arg>Add Element</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-01T00:53:11.541033" elapsed="0.073254"/>
+</kw>
+<var name="${i}">5</var>
+<status status="PASS" start="2026-05-01T00:53:11.541033" elapsed="0.073254"/>
+</iter>
+<iter>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-05-01T00:53:11.615494" level="INFO">Clicking button 'Add Element'.</msg>
+<arg>Add Element</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-01T00:53:11.615494" elapsed="0.061419"/>
+</kw>
+<var name="${i}">6</var>
+<status status="PASS" start="2026-05-01T00:53:11.615494" elapsed="0.061419"/>
+</iter>
+<iter>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-05-01T00:53:11.676913" level="INFO">Clicking button 'Add Element'.</msg>
+<arg>Add Element</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-01T00:53:11.676913" elapsed="0.048427"/>
+</kw>
+<var name="${i}">7</var>
+<status status="PASS" start="2026-05-01T00:53:11.676913" elapsed="0.048427"/>
+</iter>
+<iter>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-05-01T00:53:11.725340" level="INFO">Clicking button 'Add Element'.</msg>
+<arg>Add Element</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-01T00:53:11.725340" elapsed="0.047591"/>
+</kw>
+<var name="${i}">8</var>
+<status status="PASS" start="2026-05-01T00:53:11.725340" elapsed="0.047591"/>
+</iter>
+<iter>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-05-01T00:53:11.772931" level="INFO">Clicking button 'Add Element'.</msg>
+<arg>Add Element</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-01T00:53:11.772931" elapsed="0.049331"/>
+</kw>
+<var name="${i}">9</var>
+<status status="PASS" start="2026-05-01T00:53:11.772931" elapsed="0.049331"/>
+</iter>
+<iter>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-05-01T00:53:11.823292" level="INFO">Clicking button 'Add Element'.</msg>
+<arg>Add Element</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-01T00:53:11.823292" elapsed="0.049246"/>
+</kw>
+<var name="${i}">10</var>
+<status status="PASS" start="2026-05-01T00:53:11.823292" elapsed="0.050666"/>
+</iter>
+<iter>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-05-01T00:53:11.873958" level="INFO">Clicking button 'Add Element'.</msg>
+<arg>Add Element</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-01T00:53:11.873958" elapsed="0.062401"/>
+</kw>
+<var name="${i}">11</var>
+<status status="PASS" start="2026-05-01T00:53:11.873958" elapsed="0.062401"/>
+</iter>
+<iter>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-05-01T00:53:11.937359" level="INFO">Clicking button 'Add Element'.</msg>
+<arg>Add Element</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-01T00:53:11.936359" elapsed="0.046368"/>
+</kw>
+<var name="${i}">12</var>
+<status status="PASS" start="2026-05-01T00:53:11.936359" elapsed="0.047798"/>
+</iter>
+<iter>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-05-01T00:53:11.984157" level="INFO">Clicking button 'Add Element'.</msg>
+<arg>Add Element</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-01T00:53:11.984157" elapsed="0.046675"/>
+</kw>
+<var name="${i}">13</var>
+<status status="PASS" start="2026-05-01T00:53:11.984157" elapsed="0.046675"/>
+</iter>
+<iter>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-05-01T00:53:12.031833" level="INFO">Clicking button 'Add Element'.</msg>
+<arg>Add Element</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-01T00:53:12.031833" elapsed="0.047996"/>
+</kw>
+<var name="${i}">14</var>
+<status status="PASS" start="2026-05-01T00:53:12.031833" elapsed="0.047996"/>
+</iter>
+<iter>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-05-01T00:53:12.079829" level="INFO">Clicking button 'Add Element'.</msg>
+<arg>Add Element</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-01T00:53:12.079829" elapsed="0.047611"/>
+</kw>
+<var name="${i}">15</var>
+<status status="PASS" start="2026-05-01T00:53:12.079829" elapsed="0.047611"/>
+</iter>
+<iter>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-05-01T00:53:12.127440" level="INFO">Clicking button 'Add Element'.</msg>
+<arg>Add Element</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-01T00:53:12.127440" elapsed="0.065702"/>
+</kw>
+<var name="${i}">16</var>
+<status status="PASS" start="2026-05-01T00:53:12.127440" elapsed="0.065702"/>
+</iter>
+<iter>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-05-01T00:53:12.194242" level="INFO">Clicking button 'Add Element'.</msg>
+<arg>Add Element</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-01T00:53:12.194242" elapsed="0.048319"/>
+</kw>
+<var name="${i}">17</var>
+<status status="PASS" start="2026-05-01T00:53:12.193142" elapsed="0.049419"/>
+</iter>
+<iter>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-05-01T00:53:12.243963" level="INFO">Clicking button 'Add Element'.</msg>
+<arg>Add Element</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-01T00:53:12.243963" elapsed="0.048375"/>
+</kw>
+<var name="${i}">18</var>
+<status status="PASS" start="2026-05-01T00:53:12.243963" elapsed="0.048375"/>
+</iter>
+<iter>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-05-01T00:53:12.292338" level="INFO">Clicking button 'Add Element'.</msg>
+<arg>Add Element</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-01T00:53:12.292338" elapsed="0.047502"/>
+</kw>
+<var name="${i}">19</var>
+<status status="PASS" start="2026-05-01T00:53:12.292338" elapsed="0.047502"/>
+</iter>
+<var>${i}</var>
+<value>20</value>
+<status status="PASS" start="2026-05-01T00:53:09.878152" elapsed="2.461688"/>
+</for>
+<kw name="Get Element Count" owner="SeleniumLibrary">
+<msg time="2026-05-01T00:53:12.350178" level="INFO">${elementos} = 20</msg>
+<var>${elementos}</var>
+<arg>xpath=//button[text()='Delete']</arg>
+<doc>Returns the number of elements matching ``locator``.</doc>
+<status status="PASS" start="2026-05-01T00:53:12.339840" elapsed="0.010338"/>
+</kw>
+<kw name="Should Be Equal As Integers" owner="BuiltIn">
+<msg time="2026-05-01T00:53:12.351177" level="INFO">Argument types are:
+&lt;class 'int'&gt;
+&lt;class 'str'&gt;</msg>
+<arg>${elementos}</arg>
+<arg>20</arg>
+<doc>Fails if objects are unequal after converting them to integers.</doc>
+<status status="PASS" start="2026-05-01T00:53:12.350178" elapsed="0.000999"/>
+</kw>
+<for flavor="IN RANGE">
+<iter>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-05-01T00:53:12.351177" level="INFO">Clicking button 'xpath=(//button[text()='Delete'])[1]'.</msg>
+<arg>xpath=(//button[text()='Delete'])[1]</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-01T00:53:12.351177" elapsed="0.079220"/>
+</kw>
+<var name="${i}">0</var>
+<status status="PASS" start="2026-05-01T00:53:12.351177" elapsed="0.079220"/>
+</iter>
+<iter>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-05-01T00:53:12.430397" level="INFO">Clicking button 'xpath=(//button[text()='Delete'])[1]'.</msg>
+<arg>xpath=(//button[text()='Delete'])[1]</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-01T00:53:12.430397" elapsed="0.054589"/>
+</kw>
+<var name="${i}">1</var>
+<status status="PASS" start="2026-05-01T00:53:12.430397" elapsed="0.054589"/>
+</iter>
+<iter>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-05-01T00:53:12.486129" level="INFO">Clicking button 'xpath=(//button[text()='Delete'])[1]'.</msg>
+<arg>xpath=(//button[text()='Delete'])[1]</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-01T00:53:12.484986" elapsed="0.051305"/>
+</kw>
+<var name="${i}">2</var>
+<status status="PASS" start="2026-05-01T00:53:12.484986" elapsed="0.051305"/>
+</iter>
+<iter>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-05-01T00:53:12.537530" level="INFO">Clicking button 'xpath=(//button[text()='Delete'])[1]'.</msg>
+<arg>xpath=(//button[text()='Delete'])[1]</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-01T00:53:12.537530" elapsed="0.055213"/>
+</kw>
+<var name="${i}">3</var>
+<status status="PASS" start="2026-05-01T00:53:12.536291" elapsed="0.056452"/>
+</iter>
+<iter>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-05-01T00:53:12.593750" level="INFO">Clicking button 'xpath=(//button[text()='Delete'])[1]'.</msg>
+<arg>xpath=(//button[text()='Delete'])[1]</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-01T00:53:12.593750" elapsed="0.085667"/>
+</kw>
+<var name="${i}">4</var>
+<status status="PASS" start="2026-05-01T00:53:12.592743" elapsed="0.086674"/>
+</iter>
+<iter>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-05-01T00:53:12.680416" level="INFO">Clicking button 'xpath=(//button[text()='Delete'])[1]'.</msg>
+<arg>xpath=(//button[text()='Delete'])[1]</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-01T00:53:12.679417" elapsed="0.064422"/>
+</kw>
+<var name="${i}">5</var>
+<status status="PASS" start="2026-05-01T00:53:12.679417" elapsed="0.064422"/>
+</iter>
+<iter>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-05-01T00:53:12.744857" level="INFO">Clicking button 'xpath=(//button[text()='Delete'])[1]'.</msg>
+<arg>xpath=(//button[text()='Delete'])[1]</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-01T00:53:12.743839" elapsed="0.064632"/>
+</kw>
+<var name="${i}">6</var>
+<status status="PASS" start="2026-05-01T00:53:12.743839" elapsed="0.064632"/>
+</iter>
+<iter>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-05-01T00:53:12.808471" level="INFO">Clicking button 'xpath=(//button[text()='Delete'])[1]'.</msg>
+<arg>xpath=(//button[text()='Delete'])[1]</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-01T00:53:12.808471" elapsed="0.065334"/>
+</kw>
+<var name="${i}">7</var>
+<status status="PASS" start="2026-05-01T00:53:12.808471" elapsed="0.065334"/>
+</iter>
+<iter>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-05-01T00:53:12.875343" level="INFO">Clicking button 'xpath=(//button[text()='Delete'])[1]'.</msg>
+<arg>xpath=(//button[text()='Delete'])[1]</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-01T00:53:12.873805" elapsed="0.064384"/>
+</kw>
+<var name="${i}">8</var>
+<status status="PASS" start="2026-05-01T00:53:12.873805" elapsed="0.064384"/>
+</iter>
+<iter>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-05-01T00:53:12.939399" level="INFO">Clicking button 'xpath=(//button[text()='Delete'])[1]'.</msg>
+<arg>xpath=(//button[text()='Delete'])[1]</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-01T00:53:12.938883" elapsed="0.076510"/>
+</kw>
+<var name="${i}">9</var>
+<status status="PASS" start="2026-05-01T00:53:12.938883" elapsed="0.076510"/>
+</iter>
+<iter>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-05-01T00:53:13.015393" level="INFO">Clicking button 'xpath=(//button[text()='Delete'])[1]'.</msg>
+<arg>xpath=(//button[text()='Delete'])[1]</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-01T00:53:13.015393" elapsed="0.056879"/>
+</kw>
+<var name="${i}">10</var>
+<status status="PASS" start="2026-05-01T00:53:13.015393" elapsed="0.058051"/>
+</iter>
+<iter>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-05-01T00:53:13.073444" level="INFO">Clicking button 'xpath=(//button[text()='Delete'])[1]'.</msg>
+<arg>xpath=(//button[text()='Delete'])[1]</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-01T00:53:13.073444" elapsed="0.063062"/>
+</kw>
+<var name="${i}">11</var>
+<status status="PASS" start="2026-05-01T00:53:13.073444" elapsed="0.063062"/>
+</iter>
+<iter>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-05-01T00:53:13.137958" level="INFO">Clicking button 'xpath=(//button[text()='Delete'])[1]'.</msg>
+<arg>xpath=(//button[text()='Delete'])[1]</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-01T00:53:13.137958" elapsed="0.052326"/>
+</kw>
+<var name="${i}">12</var>
+<status status="PASS" start="2026-05-01T00:53:13.136506" elapsed="0.053778"/>
+</iter>
+<iter>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-05-01T00:53:13.191286" level="INFO">Clicking button 'xpath=(//button[text()='Delete'])[1]'.</msg>
+<arg>xpath=(//button[text()='Delete'])[1]</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-01T00:53:13.190284" elapsed="0.053834"/>
+</kw>
+<var name="${i}">13</var>
+<status status="PASS" start="2026-05-01T00:53:13.190284" elapsed="0.053834"/>
+</iter>
+<iter>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-05-01T00:53:13.245116" level="INFO">Clicking button 'xpath=(//button[text()='Delete'])[1]'.</msg>
+<arg>xpath=(//button[text()='Delete'])[1]</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-01T00:53:13.244118" elapsed="0.053535"/>
+</kw>
+<var name="${i}">14</var>
+<status status="PASS" start="2026-05-01T00:53:13.244118" elapsed="0.053535"/>
+</iter>
+<iter>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-05-01T00:53:13.297653" level="INFO">Clicking button 'xpath=(//button[text()='Delete'])[1]'.</msg>
+<arg>xpath=(//button[text()='Delete'])[1]</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-01T00:53:13.297653" elapsed="0.052572"/>
+</kw>
+<var name="${i}">15</var>
+<status status="PASS" start="2026-05-01T00:53:13.297653" elapsed="0.052572"/>
+</iter>
+<iter>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-05-01T00:53:13.351229" level="INFO">Clicking button 'xpath=(//button[text()='Delete'])[1]'.</msg>
+<arg>xpath=(//button[text()='Delete'])[1]</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-01T00:53:13.350225" elapsed="0.072980"/>
+</kw>
+<var name="${i}">16</var>
+<status status="PASS" start="2026-05-01T00:53:13.350225" elapsed="0.072980"/>
+</iter>
+<iter>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-05-01T00:53:13.424249" level="INFO">Clicking button 'xpath=(//button[text()='Delete'])[1]'.</msg>
+<arg>xpath=(//button[text()='Delete'])[1]</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-01T00:53:13.424249" elapsed="0.051983"/>
+</kw>
+<var name="${i}">17</var>
+<status status="PASS" start="2026-05-01T00:53:13.424249" elapsed="0.051983"/>
+</iter>
+<iter>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-05-01T00:53:13.477535" level="INFO">Clicking button 'xpath=(//button[text()='Delete'])[1]'.</msg>
+<arg>xpath=(//button[text()='Delete'])[1]</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-01T00:53:13.477535" elapsed="0.051160"/>
+</kw>
+<var name="${i}">18</var>
+<status status="PASS" start="2026-05-01T00:53:13.477535" elapsed="0.051160"/>
+</iter>
+<iter>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-05-01T00:53:13.529900" level="INFO">Clicking button 'xpath=(//button[text()='Delete'])[1]'.</msg>
+<arg>xpath=(//button[text()='Delete'])[1]</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-01T00:53:13.529900" elapsed="0.053819"/>
+</kw>
+<var name="${i}">19</var>
+<status status="PASS" start="2026-05-01T00:53:13.529900" elapsed="0.053819"/>
+</iter>
+<var>${i}</var>
+<value>20</value>
+<status status="PASS" start="2026-05-01T00:53:12.351177" elapsed="1.232542"/>
+</for>
+<kw name="Get Element Count" owner="SeleniumLibrary">
+<msg time="2026-05-01T00:53:13.614760" level="INFO">${elementos_final} = 0</msg>
+<var>${elementos_final}</var>
+<arg>xpath=//button[text()='Delete']</arg>
+<doc>Returns the number of elements matching ``locator``.</doc>
+<status status="PASS" start="2026-05-01T00:53:13.584796" elapsed="0.029964"/>
+</kw>
+<kw name="Should Be Equal As Integers" owner="BuiltIn">
+<msg time="2026-05-01T00:53:13.616244" level="INFO">Argument types are:
+&lt;class 'int'&gt;
+&lt;class 'str'&gt;</msg>
+<arg>${elementos_final}</arg>
+<arg>0</arg>
+<doc>Fails if objects are unequal after converting them to integers.</doc>
+<status status="PASS" start="2026-05-01T00:53:13.614760" elapsed="0.001484"/>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-05-01T00:53:13.616244" elapsed="2.215444"/>
+</kw>
+<status status="PASS" start="2026-05-01T00:53:08.376240" elapsed="7.456449"/>
+</test>
+<test id="s1-t2" name="TC_002_Autenticacion_Basica_Credenciales_Validas" line="29">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-05-01T00:53:15.833689" level="INFO">Opening browser 'edge' to base url 'https://admin:admin@the-internet.herokuapp.com/basic_auth'.</msg>
+<arg>https://admin:admin@the-internet.herokuapp.com/basic_auth</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-05-01T00:53:15.833689" elapsed="2.549045"/>
+</kw>
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<msg time="2026-05-01T00:53:18.396734" level="INFO">Current page contains text 'Congratulations! You must have the proper credentials.'.</msg>
+<arg>Congratulations! You must have the proper credentials.</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="PASS" start="2026-05-01T00:53:18.382734" elapsed="0.015000"/>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-05-01T00:53:18.397734" elapsed="2.168700"/>
+</kw>
+<status status="PASS" start="2026-05-01T00:53:15.832689" elapsed="4.733745"/>
+</test>
+<test id="s1-t3" name="TC_002_Autenticacion_Basica_Credenciales_Invalidas" line="34">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-05-01T00:53:20.567438" level="INFO">Opening browser 'edge' to base url 'https://admin1:admin1@the-internet.herokuapp.com/basic_auth'.</msg>
+<arg>https://admin1:admin1@the-internet.herokuapp.com/basic_auth</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-05-01T00:53:20.567438" elapsed="1.559869"/>
+</kw>
+<kw name="Page Should Not Contain" owner="SeleniumLibrary">
+<msg time="2026-05-01T00:53:22.181019" level="INFO">Current page does not contain text 'Congratulations! You must have the proper credentials.'.</msg>
+<arg>Congratulations! You must have the proper credentials.</arg>
+<doc>Verifies the current page does not contain ``text``.</doc>
+<status status="PASS" start="2026-05-01T00:53:22.128306" elapsed="0.052713"/>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-05-01T00:53:22.181019" elapsed="2.173520"/>
+</kw>
+<status status="PASS" start="2026-05-01T00:53:20.567438" elapsed="3.788103"/>
+</test>
+<test id="s1-t4" name="TC_003_Checkboxes" line="40">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-05-01T00:53:24.356540" level="INFO">Opening browser 'edge' to base url 'https://the-internet.herokuapp.com/checkboxes'.</msg>
+<arg>${URL}checkboxes</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-05-01T00:53:24.356540" elapsed="2.160271"/>
+</kw>
+<kw name="Select Checkbox" owner="SeleniumLibrary">
+<msg time="2026-05-01T00:53:26.517811" level="INFO">Selecting checkbox 'xpath=(//input[@type='checkbox'])[1]'.</msg>
+<arg>xpath=(//input[@type='checkbox'])[1]</arg>
+<doc>Selects the checkbox identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-01T00:53:26.517811" elapsed="0.171582"/>
+</kw>
+<kw name="Checkbox Should Be Selected" owner="SeleniumLibrary">
+<msg time="2026-05-01T00:53:26.689393" level="INFO">Verifying checkbox 'xpath=(//input[@type='checkbox'])[1]' is selected.</msg>
+<arg>xpath=(//input[@type='checkbox'])[1]</arg>
+<doc>Verifies checkbox ``locator`` is selected/checked.</doc>
+<status status="PASS" start="2026-05-01T00:53:26.689393" elapsed="0.026508"/>
+</kw>
+<kw name="Select Checkbox" owner="SeleniumLibrary">
+<msg time="2026-05-01T00:53:26.716901" level="INFO">Selecting checkbox 'xpath=(//input[@type='checkbox'])[2]'.</msg>
+<arg>xpath=(//input[@type='checkbox'])[2]</arg>
+<doc>Selects the checkbox identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-01T00:53:26.716901" elapsed="0.021000"/>
+</kw>
+<kw name="Checkbox Should Be Selected" owner="SeleniumLibrary">
+<msg time="2026-05-01T00:53:26.738905" level="INFO">Verifying checkbox 'xpath=(//input[@type='checkbox'])[2]' is selected.</msg>
+<arg>xpath=(//input[@type='checkbox'])[2]</arg>
+<doc>Verifies checkbox ``locator`` is selected/checked.</doc>
+<status status="PASS" start="2026-05-01T00:53:26.737901" elapsed="0.018514"/>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-05-01T00:53:26.757415" elapsed="2.184043"/>
+</kw>
+<status status="PASS" start="2026-05-01T00:53:24.355541" elapsed="4.586424"/>
+</test>
+<test id="s1-t5" name="TC_004_Context_Menu" line="52">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-05-01T00:53:28.943287" level="INFO">Opening browser 'edge' to base url 'https://the-internet.herokuapp.com/context_menu'.</msg>
+<arg>${URL}context_menu</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-05-01T00:53:28.943287" elapsed="2.314408"/>
+</kw>
+<kw name="Open Context Menu" owner="SeleniumLibrary">
+<arg>id=hot-spot</arg>
+<doc>Opens the context menu on the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-01T00:53:31.257695" elapsed="0.286909"/>
+</kw>
+<kw name="Alert Should Be Present" owner="SeleniumLibrary">
+<msg time="2026-05-01T00:53:31.544604" level="INFO">HANDLE::&lt;class 'NoneType'&gt;::None</msg>
+<arg>You selected a context menu</arg>
+<doc>Verifies that an alert is present and by default, accepts it.</doc>
+<status status="PASS" start="2026-05-01T00:53:31.544604" elapsed="0.005628"/>
+</kw>
+<kw name="Alert Should Not Be Present" owner="SeleniumLibrary">
+<doc>Verifies that no alert is present.</doc>
+<status status="PASS" start="2026-05-01T00:53:31.551233" elapsed="5.047074"/>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-05-01T00:53:36.598307" elapsed="2.231859"/>
+</kw>
+<status status="PASS" start="2026-05-01T00:53:28.941965" elapsed="9.889205"/>
+</test>
+<test id="s1-t6" name="TC_005_Elementos_Que_Desaparecen" line="65">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-05-01T00:53:38.832168" level="INFO">Opening browser 'edge' to base url 'https://the-internet.herokuapp.com/disappearing_elements'.</msg>
+<arg>${URL}disappearing_elements</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-05-01T00:53:38.832168" elapsed="2.292985"/>
+</kw>
+<kw name="Actualizar Hasta Que Gallery Sea Visible" owner="keywords">
+<for flavor="IN RANGE">
+<iter>
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Page Should Contain Element" owner="SeleniumLibrary">
+<msg time="2026-05-01T00:53:41.167658" level="INFO">Current page contains element 'xpath=//a[text()='Gallery']'.</msg>
+<arg>xpath=//a[text()='Gallery']</arg>
+<doc>Verifies that element ``locator`` is found on the current page.</doc>
+<status status="PASS" start="2026-05-01T00:53:41.132152" elapsed="0.035506"/>
+</kw>
+<msg time="2026-05-01T00:53:41.167658" level="INFO">${existe} = True</msg>
+<var>${existe}</var>
+<arg>Page Should Contain Element</arg>
+<arg>xpath=//a[text()='Gallery']</arg>
+<doc>Runs the specified keyword and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2026-05-01T00:53:41.128153" elapsed="0.039505"/>
+</kw>
+<if>
+<branch type="IF" condition="${existe}">
+<return>
+<status status="PASS" start="2026-05-01T00:53:41.167658" elapsed="0.000000"/>
+</return>
+<status status="PASS" start="2026-05-01T00:53:41.167658" elapsed="0.000000"/>
+</branch>
+<status status="PASS" start="2026-05-01T00:53:41.167658" elapsed="0.000000"/>
+</if>
+<kw name="Reload Page" owner="SeleniumLibrary">
+<doc>Simulates user reloading page.</doc>
+<status status="NOT RUN" start="2026-05-01T00:53:41.168657" elapsed="0.000000"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<arg>0.5s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="NOT RUN" start="2026-05-01T00:53:41.168657" elapsed="0.000000"/>
+</kw>
+<var name="${i}">0</var>
+<status status="PASS" start="2026-05-01T00:53:41.127153" elapsed="0.041504"/>
+</iter>
+<var>${i}</var>
+<value>30</value>
+<status status="PASS" start="2026-05-01T00:53:41.127153" elapsed="0.041504"/>
+</for>
+<kw name="Fail" owner="BuiltIn">
+<arg>El botón Gallery no apareció después de actualizar varias veces.</arg>
+<doc>Fails the test with the given message and optionally alters its tags.</doc>
+<status status="NOT RUN" start="2026-05-01T00:53:41.168657" elapsed="0.000000"/>
+</kw>
+<status status="PASS" start="2026-05-01T00:53:41.127153" elapsed="0.041504"/>
+</kw>
+<kw name="Page Should Contain Element" owner="SeleniumLibrary">
+<msg time="2026-05-01T00:53:41.174820" level="INFO">Current page contains element 'xpath=//a[text()='Gallery']'.</msg>
+<arg>xpath=//a[text()='Gallery']</arg>
+<doc>Verifies that element ``locator`` is found on the current page.</doc>
+<status status="PASS" start="2026-05-01T00:53:41.168657" elapsed="0.006163"/>
+</kw>
+<kw name="Actualizar Hasta Que Gallery No Sea Visible" owner="keywords">
+<for flavor="IN RANGE">
+<iter>
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Page Should Contain Element" owner="SeleniumLibrary">
+<msg time="2026-05-01T00:53:41.212837" level="INFO">Current page contains element 'xpath=//a[text()='Gallery']'.</msg>
+<arg>xpath=//a[text()='Gallery']</arg>
+<doc>Verifies that element ``locator`` is found on the current page.</doc>
+<status status="PASS" start="2026-05-01T00:53:41.176830" elapsed="0.036007"/>
+</kw>
+<msg time="2026-05-01T00:53:41.212837" level="INFO">${existe} = True</msg>
+<var>${existe}</var>
+<arg>Page Should Contain Element</arg>
+<arg>xpath=//a[text()='Gallery']</arg>
+<doc>Runs the specified keyword and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2026-05-01T00:53:41.176830" elapsed="0.036007"/>
+</kw>
+<if>
+<branch type="IF" condition="not ${existe}">
+<return>
+<status status="NOT RUN" start="2026-05-01T00:53:41.213837" elapsed="0.000000"/>
+</return>
+<status status="NOT RUN" start="2026-05-01T00:53:41.212837" elapsed="0.001000"/>
+</branch>
+<status status="PASS" start="2026-05-01T00:53:41.212837" elapsed="0.001000"/>
+</if>
+<kw name="Reload Page" owner="SeleniumLibrary">
+<doc>Simulates user reloading page.</doc>
+<status status="PASS" start="2026-05-01T00:53:41.213837" elapsed="0.124864"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-05-01T00:53:41.839861" level="INFO">Slept 500 milliseconds.</msg>
+<arg>0.5s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-05-01T00:53:41.338701" elapsed="0.501160"/>
+</kw>
+<var name="${i}">0</var>
+<status status="PASS" start="2026-05-01T00:53:41.175817" elapsed="0.664044"/>
+</iter>
+<iter>
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Page Should Contain Element" owner="SeleniumLibrary">
+<msg time="2026-05-01T00:53:41.939631" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-1.png"&gt;&lt;img src="selenium-screenshot-1.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2026-05-01T00:53:41.939631" level="FAIL">Page should have contained element 'xpath=//a[text()='Gallery']' but did not.</msg>
+<arg>xpath=//a[text()='Gallery']</arg>
+<doc>Verifies that element ``locator`` is found on the current page.</doc>
+<status status="FAIL" start="2026-05-01T00:53:41.841868" elapsed="0.099781">Page should have contained element 'xpath=//a[text()='Gallery']' but did not.</status>
+</kw>
+<msg time="2026-05-01T00:53:41.941649" level="INFO">${existe} = False</msg>
+<var>${existe}</var>
+<arg>Page Should Contain Element</arg>
+<arg>xpath=//a[text()='Gallery']</arg>
+<doc>Runs the specified keyword and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2026-05-01T00:53:41.839861" elapsed="0.101788"/>
+</kw>
+<if>
+<branch type="IF" condition="not ${existe}">
+<return>
+<status status="PASS" start="2026-05-01T00:53:41.941649" elapsed="0.000000"/>
+</return>
+<status status="PASS" start="2026-05-01T00:53:41.941649" elapsed="0.000000"/>
+</branch>
+<status status="PASS" start="2026-05-01T00:53:41.941649" elapsed="0.000000"/>
+</if>
+<kw name="Reload Page" owner="SeleniumLibrary">
+<doc>Simulates user reloading page.</doc>
+<status status="NOT RUN" start="2026-05-01T00:53:41.941649" elapsed="0.000000"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<arg>0.5s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="NOT RUN" start="2026-05-01T00:53:41.942814" elapsed="0.000000"/>
+</kw>
+<var name="${i}">1</var>
+<status status="PASS" start="2026-05-01T00:53:41.839861" elapsed="0.102953"/>
+</iter>
+<var>${i}</var>
+<value>30</value>
+<status status="PASS" start="2026-05-01T00:53:41.175817" elapsed="0.766997"/>
+</for>
+<kw name="Fail" owner="BuiltIn">
+<arg>El botón Gallery no desapareció después de actualizar varias veces.</arg>
+<doc>Fails the test with the given message and optionally alters its tags.</doc>
+<status status="NOT RUN" start="2026-05-01T00:53:41.942814" elapsed="0.000000"/>
+</kw>
+<status status="PASS" start="2026-05-01T00:53:41.175817" elapsed="0.766997"/>
+</kw>
+<kw name="Page Should Not Contain Element" owner="SeleniumLibrary">
+<msg time="2026-05-01T00:53:41.947470" level="INFO">Current page does not contain element 'xpath=//a[text()='Gallery']'.</msg>
+<arg>xpath=//a[text()='Gallery']</arg>
+<doc>Verifies that element ``locator`` is not found on the current page.</doc>
+<status status="PASS" start="2026-05-01T00:53:41.942814" elapsed="0.004656"/>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-05-01T00:53:41.948878" elapsed="2.187892"/>
+</kw>
+<status status="PASS" start="2026-05-01T00:53:38.832168" elapsed="5.305602"/>
+</test>
+<test id="s1-t7" name="TC_006_Drag_And_Drop" line="75">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-05-01T00:53:44.139771" level="INFO">Opening browser 'edge' to base url 'https://the-internet.herokuapp.com/drag_and_drop'.</msg>
+<arg>${URL}drag_and_drop</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-05-01T00:53:44.138772" elapsed="2.250834"/>
+</kw>
+<kw name="Drag And Drop" owner="SeleniumLibrary">
+<arg>id=column-a</arg>
+<arg>id=column-b</arg>
+<doc>Drags the element identified by ``locator`` into the ``target`` element.</doc>
+<status status="PASS" start="2026-05-01T00:53:46.390607" elapsed="0.587738"/>
+</kw>
+<kw name="Validar Intercambio" owner="keywords">
+<kw name="Get Text" owner="SeleniumLibrary">
+<msg time="2026-05-01T00:53:47.032416" level="INFO">${textoA} = B</msg>
+<var>${textoA}</var>
+<arg>id=column-a</arg>
+<doc>Returns the text value of the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-01T00:53:46.990347" elapsed="0.043069"/>
+</kw>
+<kw name="Get Text" owner="SeleniumLibrary">
+<msg time="2026-05-01T00:53:47.058945" level="INFO">${textoB} = A</msg>
+<var>${textoB}</var>
+<arg>id=column-b</arg>
+<doc>Returns the text value of the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-01T00:53:47.034417" elapsed="0.024528"/>
+</kw>
+<kw name="Should Contain" owner="BuiltIn">
+<arg>${textoA}</arg>
+<arg>${esperadoA}</arg>
+<doc>Fails if ``container`` does not contain ``item`` one or more times.</doc>
+<status status="PASS" start="2026-05-01T00:53:47.058945" elapsed="0.001352"/>
+</kw>
+<kw name="Should Contain" owner="BuiltIn">
+<arg>${textoB}</arg>
+<arg>${esperadoB}</arg>
+<doc>Fails if ``container`` does not contain ``item`` one or more times.</doc>
+<status status="PASS" start="2026-05-01T00:53:47.060297" elapsed="0.000503"/>
+</kw>
+<arg>B</arg>
+<arg>A</arg>
+<status status="PASS" start="2026-05-01T00:53:46.989347" elapsed="0.071453"/>
+</kw>
+<kw name="Drag And Drop" owner="SeleniumLibrary">
+<arg>id=column-a</arg>
+<arg>id=column-b</arg>
+<doc>Drags the element identified by ``locator`` into the ``target`` element.</doc>
+<status status="PASS" start="2026-05-01T00:53:47.060800" elapsed="0.614314"/>
+</kw>
+<kw name="Validar Intercambio" owner="keywords">
+<kw name="Get Text" owner="SeleniumLibrary">
+<msg time="2026-05-01T00:53:47.691496" level="INFO">${textoA} = A</msg>
+<var>${textoA}</var>
+<arg>id=column-a</arg>
+<doc>Returns the text value of the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-01T00:53:47.676516" elapsed="0.014980"/>
+</kw>
+<kw name="Get Text" owner="SeleniumLibrary">
+<msg time="2026-05-01T00:53:47.702100" level="INFO">${textoB} = B</msg>
+<var>${textoB}</var>
+<arg>id=column-b</arg>
+<doc>Returns the text value of the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-01T00:53:47.691496" elapsed="0.010604"/>
+</kw>
+<kw name="Should Contain" owner="BuiltIn">
+<arg>${textoA}</arg>
+<arg>${esperadoA}</arg>
+<doc>Fails if ``container`` does not contain ``item`` one or more times.</doc>
+<status status="PASS" start="2026-05-01T00:53:47.702100" elapsed="0.001269"/>
+</kw>
+<kw name="Should Contain" owner="BuiltIn">
+<arg>${textoB}</arg>
+<arg>${esperadoB}</arg>
+<doc>Fails if ``container`` does not contain ``item`` one or more times.</doc>
+<status status="PASS" start="2026-05-01T00:53:47.703369" elapsed="0.000000"/>
+</kw>
+<arg>A</arg>
+<arg>B</arg>
+<status status="PASS" start="2026-05-01T00:53:47.676516" elapsed="0.026853"/>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-05-01T00:53:47.703369" elapsed="2.201238"/>
+</kw>
+<status status="PASS" start="2026-05-01T00:53:44.138772" elapsed="5.766834"/>
+</test>
+<test id="s1-t8" name="TC_007_Controles_Dinamicos" line="88">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-05-01T00:53:49.907605" level="INFO">Opening browser 'edge' to base url 'https://the-internet.herokuapp.com/dynamic_controls'.</msg>
+<arg>${URL}dynamic_controls</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-05-01T00:53:49.906604" elapsed="2.554879"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-05-01T00:53:52.462964" level="INFO">Clicking button 'Remove'.</msg>
+<arg>Remove</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-01T00:53:52.462964" elapsed="0.092847"/>
+</kw>
+<kw name="Wait Until Element Is Not Visible" owner="SeleniumLibrary">
+<arg>id=checkbox</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is not visible.</doc>
+<status status="PASS" start="2026-05-01T00:53:52.557008" elapsed="3.097167"/>
+</kw>
+<kw name="Page Should Not Contain Element" owner="SeleniumLibrary">
+<msg time="2026-05-01T00:53:55.686593" level="INFO">Current page does not contain element 'id=checkbox'.</msg>
+<arg>id=checkbox</arg>
+<doc>Verifies that element ``locator`` is not found on the current page.</doc>
+<status status="PASS" start="2026-05-01T00:53:55.655174" elapsed="0.032417"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-05-01T00:53:55.688591" level="INFO">Clicking button 'Enable'.</msg>
+<arg>Enable</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-01T00:53:55.687591" elapsed="0.187375"/>
+</kw>
+<kw name="Wait Until Element Is Enabled" owner="SeleniumLibrary">
+<arg>xpath=//input[@type='text']</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is enabled.</doc>
+<status status="PASS" start="2026-05-01T00:53:55.875965" elapsed="3.106080"/>
+</kw>
+<kw name="Element Should Be Enabled" owner="SeleniumLibrary">
+<arg>xpath=//input[@type='text']</arg>
+<doc>Verifies that element identified by ``locator`` is enabled.</doc>
+<status status="PASS" start="2026-05-01T00:53:58.982045" elapsed="0.016335"/>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-05-01T00:53:58.999380" elapsed="2.232737"/>
+</kw>
+<status status="PASS" start="2026-05-01T00:53:49.906604" elapsed="11.326513"/>
+</test>
+<test id="s1-t9" name="TC_008_Menu_Flotante" line="107">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-05-01T00:54:01.235117" level="INFO">Opening browser 'edge' to base url 'https://the-internet.herokuapp.com/floating_menu'.</msg>
+<arg>${URL}floating_menu</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-05-01T00:54:01.235117" elapsed="2.264119"/>
+</kw>
+<kw name="Execute Javascript" owner="SeleniumLibrary">
+<msg time="2026-05-01T00:54:03.499236" level="INFO">Executing JavaScript:
+window.scrollTo(0, document.body.scrollHeight)
+Without any arguments.</msg>
+<arg>window.scrollTo(0, document.body.scrollHeight)</arg>
+<doc>Executes the given JavaScript code with possible arguments.</doc>
+<status status="PASS" start="2026-05-01T00:54:03.499236" elapsed="0.010113"/>
+</kw>
+<kw name="Element Should Be Visible" owner="SeleniumLibrary">
+<msg time="2026-05-01T00:54:03.527476" level="INFO">Element 'xpath=//a[text()='Home']' is displayed.</msg>
+<arg>xpath=//a[text()='Home']</arg>
+<doc>Verifies that the element identified by ``locator`` is visible.</doc>
+<status status="PASS" start="2026-05-01T00:54:03.509349" elapsed="0.018127"/>
+</kw>
+<kw name="Element Should Be Visible" owner="SeleniumLibrary">
+<msg time="2026-05-01T00:54:03.541281" level="INFO">Element 'xpath=//a[text()='News']' is displayed.</msg>
+<arg>xpath=//a[text()='News']</arg>
+<doc>Verifies that the element identified by ``locator`` is visible.</doc>
+<status status="PASS" start="2026-05-01T00:54:03.528682" elapsed="0.012599"/>
+</kw>
+<kw name="Element Should Be Visible" owner="SeleniumLibrary">
+<msg time="2026-05-01T00:54:03.553828" level="INFO">Element 'xpath=//a[text()='Contact']' is displayed.</msg>
+<arg>xpath=//a[text()='Contact']</arg>
+<doc>Verifies that the element identified by ``locator`` is visible.</doc>
+<status status="PASS" start="2026-05-01T00:54:03.541281" elapsed="0.012547"/>
+</kw>
+<kw name="Element Should Be Visible" owner="SeleniumLibrary">
+<msg time="2026-05-01T00:54:03.567043" level="INFO">Element 'xpath=//a[text()='About']' is displayed.</msg>
+<arg>xpath=//a[text()='About']</arg>
+<doc>Verifies that the element identified by ``locator`` is visible.</doc>
+<status status="PASS" start="2026-05-01T00:54:03.553828" elapsed="0.013215"/>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-05-01T00:54:03.568298" elapsed="2.167825"/>
+</kw>
+<status status="PASS" start="2026-05-01T00:54:01.234117" elapsed="4.502006"/>
+</test>
+<test id="s1-t10" name="TC_009_Autenticacion_Con_Formulario" line="120">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-05-01T00:54:05.738136" level="INFO">Opening browser 'edge' to base url 'https://the-internet.herokuapp.com/login'.</msg>
+<arg>${URL}login</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-05-01T00:54:05.737124" elapsed="2.566811"/>
+</kw>
+<kw name="Login Valido" owner="keywords">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-05-01T00:54:08.304934" level="INFO">Typing text 'tomsmith' into text field 'id=username'.</msg>
+<arg>id=username</arg>
+<arg>tomsmith</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-01T00:54:08.303935" elapsed="0.083076"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-05-01T00:54:08.388090" level="INFO">Typing text 'SuperSecretPassword!' into text field 'id=password'.</msg>
+<arg>id=password</arg>
+<arg>SuperSecretPassword!</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-01T00:54:08.388090" elapsed="0.080105"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-05-01T00:54:08.468195" level="INFO">Clicking button 'xpath=//button[@type='submit']'.</msg>
+<arg>xpath=//button[@type='submit']</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-01T00:54:08.468195" elapsed="0.065492"/>
+</kw>
+<kw name="Wait Until Page Contains" owner="SeleniumLibrary">
+<arg>You logged into a secure area!</arg>
+<arg>5s</arg>
+<doc>Waits until ``text`` appears on the current page.</doc>
+<status status="PASS" start="2026-05-01T00:54:08.533687" elapsed="0.283943"/>
+</kw>
+<status status="PASS" start="2026-05-01T00:54:08.303935" elapsed="0.513695"/>
+</kw>
+<kw name="Logout" owner="keywords">
+<kw name="Click Link" owner="SeleniumLibrary">
+<msg time="2026-05-01T00:54:08.818630" level="INFO">Clicking link 'Logout'.</msg>
+<arg>Logout</arg>
+<doc>Clicks a link identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-01T00:54:08.818630" elapsed="0.331602"/>
+</kw>
+<kw name="Wait Until Page Contains" owner="SeleniumLibrary">
+<arg>You logged out of the secure area!</arg>
+<arg>5s</arg>
+<doc>Waits until ``text`` appears on the current page.</doc>
+<status status="PASS" start="2026-05-01T00:54:09.150232" elapsed="0.011369"/>
+</kw>
+<status status="PASS" start="2026-05-01T00:54:08.817630" elapsed="0.343971"/>
+</kw>
+<kw name="Login Usuario Invalido" owner="keywords">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-05-01T00:54:09.162671" level="INFO">Typing text 'tomsmith1' into text field 'id=username'.</msg>
+<arg>id=username</arg>
+<arg>tomsmith1</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-01T00:54:09.162671" elapsed="0.075412"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-05-01T00:54:09.239201" level="INFO">Typing text 'SuperSecretPassword!' into text field 'id=password'.</msg>
+<arg>id=password</arg>
+<arg>SuperSecretPassword!</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-01T00:54:09.238083" elapsed="0.081825"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-05-01T00:54:09.320906" level="INFO">Clicking button 'xpath=//button[@type='submit']'.</msg>
+<arg>xpath=//button[@type='submit']</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-01T00:54:09.319908" elapsed="0.058722"/>
+</kw>
+<kw name="Wait Until Page Contains" owner="SeleniumLibrary">
+<arg>Your username is invalid!</arg>
+<arg>5s</arg>
+<doc>Waits until ``text`` appears on the current page.</doc>
+<status status="PASS" start="2026-05-01T00:54:09.378630" elapsed="0.279290"/>
+</kw>
+<status status="PASS" start="2026-05-01T00:54:09.161601" elapsed="0.496319"/>
+</kw>
+<kw name="Login Password Invalido" owner="keywords">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-05-01T00:54:09.659160" level="INFO">Typing text 'tomsmith' into text field 'id=username'.</msg>
+<arg>id=username</arg>
+<arg>tomsmith</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-01T00:54:09.659160" elapsed="0.057711"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-05-01T00:54:09.716871" level="INFO">Typing text 'SuperS1ecretPassword!' into text field 'id=password'.</msg>
+<arg>id=password</arg>
+<arg>SuperS1ecretPassword!</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-01T00:54:09.716871" elapsed="0.099389"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-05-01T00:54:09.816260" level="INFO">Clicking button 'xpath=//button[@type='submit']'.</msg>
+<arg>xpath=//button[@type='submit']</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-01T00:54:09.816260" elapsed="0.064402"/>
+</kw>
+<kw name="Wait Until Page Contains" owner="SeleniumLibrary">
+<arg>Your password is invalid!</arg>
+<arg>5s</arg>
+<doc>Waits until ``text`` appears on the current page.</doc>
+<status status="PASS" start="2026-05-01T00:54:09.881666" elapsed="0.479722"/>
+</kw>
+<status status="PASS" start="2026-05-01T00:54:09.659160" elapsed="0.702228"/>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-05-01T00:54:10.362388" elapsed="2.350161"/>
+</kw>
+<status status="PASS" start="2026-05-01T00:54:05.737124" elapsed="6.976426"/>
+</test>
+<test id="s1-t11" name="TC_010_Teclas_Presionadas" line="130">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-05-01T00:54:12.713550" level="INFO">Opening browser 'edge' to base url 'https://the-internet.herokuapp.com/key_presses'.</msg>
+<arg>${URL}key_presses</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-05-01T00:54:12.713550" elapsed="2.199190"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-05-01T00:54:14.913752" level="INFO">Clicking element 'id=target'.</msg>
+<arg>id=target</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-01T00:54:14.912740" elapsed="0.097515"/>
+</kw>
+<kw name="Press Keys" owner="SeleniumLibrary">
+<msg time="2026-05-01T00:54:15.011429" level="INFO">Sending key(s) ('ESCAPE',) to id=target element.</msg>
+<msg time="2026-05-01T00:54:15.294341" level="INFO">Pressing special key ESCAPE to element.</msg>
+<msg time="2026-05-01T00:54:15.294341" level="INFO">Releasing special key ESCAPE.</msg>
+<arg>id=target</arg>
+<arg>ESCAPE</arg>
+<doc>Simulates the user pressing key(s) to an element or on the active browser.</doc>
+<status status="PASS" start="2026-05-01T00:54:15.010255" elapsed="0.288093"/>
+</kw>
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<msg time="2026-05-01T00:54:15.311898" level="INFO">Current page contains text 'You entered: ESCAPE'.</msg>
+<arg>You entered: ESCAPE</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="PASS" start="2026-05-01T00:54:15.299796" elapsed="0.012102"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-05-01T00:54:15.312973" level="INFO">Clicking element 'id=target'.</msg>
+<arg>id=target</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-01T00:54:15.311898" elapsed="0.044819"/>
+</kw>
+<kw name="Press Keys" owner="SeleniumLibrary">
+<msg time="2026-05-01T00:54:15.356717" level="INFO">Sending key(s) ('SPACE',) to id=target element.</msg>
+<msg time="2026-05-01T00:54:15.635662" level="INFO">Pressing special key SPACE to element.</msg>
+<msg time="2026-05-01T00:54:15.635662" level="INFO">Releasing special key SPACE.</msg>
+<arg>id=target</arg>
+<arg>SPACE</arg>
+<doc>Simulates the user pressing key(s) to an element or on the active browser.</doc>
+<status status="PASS" start="2026-05-01T00:54:15.356717" elapsed="0.285399"/>
+</kw>
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<msg time="2026-05-01T00:54:15.657277" level="INFO">Current page contains text 'You entered: SPACE'.</msg>
+<arg>You entered: SPACE</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="PASS" start="2026-05-01T00:54:15.644594" elapsed="0.012683"/>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-05-01T00:54:15.657277" elapsed="2.178569"/>
+</kw>
+<status status="PASS" start="2026-05-01T00:54:12.713550" elapsed="5.123303"/>
+</test>
+<status status="PASS" start="2026-05-01T00:53:07.839223" elapsed="69.997630"/>
+</suite>
+<statistics>
+<total>
+<stat pass="11" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Test" id="s1" pass="11" fail="0" skip="0">Test</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
