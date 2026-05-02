@@ -28,3 +28,19 @@ En Windows:
 ```bash
 python -m venv venv
 pip install robotframework robotframework-seleniumlibrary
+```
+## Cómo ejecutar las pruebas
+
+1. Activa el entorno virtual (si no lo tienes activo):
+   - En Windows:
+     bash
+     venv\Scripts\activate
+     
+   - En macOS/Linux:
+     bash
+     source venv/bin/activate
+     
+
+2. Ejecuta la suite de pruebas con Robot Framework. Puedes usar el siguiente comando para correr todas las pruebas y guardar los resultados en la carpeta Resultados:
+   ```bash
+   robot -d Resultados Tests/test.robot
